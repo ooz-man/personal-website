@@ -11,24 +11,34 @@ export const metadata: Metadata = {
 
 const principles = [
   {
-    title: "Purposeful Innovation",
+    title: "Purpose Before Activity",
     description:
-      "Develop ideas, services, and systems around real needs rather than technology for its own sake.",
+      "Every initiative should begin with a clearly understood need, a defined purpose, and a reason to exist.",
+  },
+  {
+    title: "Evidence-Led Decisions",
+    description:
+      "Use research, customer understanding, testing, and reliable information to guide decisions rather than assumptions alone.",
   },
   {
     title: "Integrity & Accountability",
     description:
-      "Build trust through responsible decisions, clear communication, and ownership of outcomes.",
+      "Act honestly, communicate clearly, take responsibility for decisions, and remain answerable for outcomes.",
   },
   {
-    title: "Long-Term Thinking",
+    title: "Disciplined Execution",
     description:
-      "Create a foundation for sustainable ventures, practical collaboration, and continuous improvement.",
+      "Translate plans into practical work through clear responsibilities, realistic milestones, and consistent follow-through.",
   },
   {
-    title: "Learning & Research",
+    title: "Responsible Stewardship",
     description:
-      "Use research, experimentation, and structured learning to improve the quality of our work.",
+      "Use time, money, people, information, and other resources carefully, with attention to risk and long-term sustainability.",
+  },
+  {
+    title: "Learning & Adaptation",
+    description:
+      "Review results, learn from implementation, correct weaknesses, and improve the way each initiative operates.",
   },
 ];
 
@@ -48,14 +58,14 @@ const portfolio = [
     href: "/ventures",
   },
   {
-    name: "OOZII Grooming",
+    name: "OG OOzi Grooming",
     category: "Grooming & Personal Care",
     description:
       "A grooming brand focused on barbering, personal care, and related beauty services.",
     href: "/ventures",
   },
   {
-    name: "Maishago",
+    name: "Mai Shago",
     category: "Retail & Commerce",
     description:
       "A retail brand concept for sourced non-food goods, including clothing, accessories, footwear, and related products.",
@@ -331,12 +341,39 @@ export default function About() {
             </h2>
 
             <p className="mt-5 leading-8 text-[#526477]">
-              The portfolio is designed around different business areas
-              rather than treating every product or project as a separate
-              company. CMR Labs houses the engineering work and technical
-              projects; other initiatives retain their own market focus and
-              identity.
+              CMR Group is intended to coordinate distinct ventures and
+              initiatives under one strategic direction, rather than treating
+              every product or project as a separate company. CMR Labs provides
+              the engineering direction for technology projects, while each
+              venture keeps its own market focus, identity, and operating
+              requirements.
             </p>
+            <p className="mt-4 leading-8 text-[#526477]">
+              New opportunities will be explored deliberately: first by
+              identifying a practical need or market gap, then researching
+              the people and conditions involved, testing whether the idea
+              fits the Group&apos;s direction, and assessing its feasibility,
+              risks, and resource requirements. Where an idea is viable, it
+              can move into planning, a controlled pilot or early
+              implementation, and regular review. The evidence gathered at
+              each stage will help determine whether to improve, expand,
+              pause, or discontinue the initiative.
+            </p>
+            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                ["01", "Identify", "Recognise needs, problems, and opportunities worth examining."],
+                ["02", "Research", "Understand customers, the market, context, and relevant risks."],
+                ["03", "Assess", "Test strategic fit, feasibility, capacity, and resource requirements."],
+                ["04", "Plan & Pilot", "Set responsibilities and milestones, then test the approach at a manageable scale."],
+                ["05", "Review & Develop", "Measure results and decide whether to refine, grow, pause, or stop."],
+              ].map(([number, title, description]) => (
+                <article key={number} className="border border-[#DCE3E8] bg-white p-5">
+                  <p className="text-xs font-semibold tracking-[0.16em] text-[#C5A36A]">{number}</p>
+                  <h3 className="mt-3 text-lg font-bold">{title}</h3>
+                  <p className="mt-2 text-sm leading-7 text-[#617184]">{description}</p>
+                </article>
+              ))}
+            </div>
           </div>
 
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
