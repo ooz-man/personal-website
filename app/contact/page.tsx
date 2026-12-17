@@ -20,12 +20,6 @@ const contacts = [
     description: "Connect with Usman professionally",
   },
   {
-    label: "GitHub",
-    value: "github.com/ooz-man",
-    href: "https://github.com/ooz-man",
-    description: "Explore Usman personal software and engineering projects",
-  },
-  {
   label: "Instagram",
   value: "@c_m_r_group",
   href: "https://www.instagram.com/c_m_r_group/",
