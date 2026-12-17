@@ -20,7 +20,7 @@ const ventures = [
     href: "/ventures",
   },
   {
-    name: "OG OOzi Grooming",
+    name: "OOzi Grooming (OG)",
     category: "Grooming & Personal Care",
     description:
       "A grooming and personal-care business initiative focused on barbering, grooming, and beauty services.",
