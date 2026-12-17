@@ -30,7 +30,7 @@ const portfolio = [
   },
   {
     number: "03",
-    name: "OOZII Grooming",
+    name: "OG OOzi Grooming",
     category: "Grooming & Personal Care",
     description:
       "A grooming and personal-care venture concept centred on barbering, grooming services, and related customer experiences.",
@@ -39,7 +39,7 @@ const portfolio = [
   },
   {
     number: "04",
-    name: "Maishago",
+    name: "Mai Shago",
     category: "Retail & Commerce",
     description:
       "A non-food retail concept focused on sourcing and selling clothing, heritage accessories, footwear, and related merchandise.",

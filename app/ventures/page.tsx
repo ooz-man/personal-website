@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Ventures",
   description:
-    "Explore the emerging CMR Group portfolio, including CMR Labs, Fruvita, OOZII Grooming, Maishago, and CMR Studio.",
+    "Explore the emerging CMR Group portfolio, including CMR Labs, Fruvita, OG OOzi Grooming, Mai Shago, and CMR Studio.",
 };
 
 const ventures = [
@@ -25,13 +25,13 @@ const ventures = [
     category: "Food, Produce & Agriculture",
     description:
       "A fruit and produce brand focused on hygienic retail, with a longer-term vision for beverages, food products, distribution, and agricultural sourcing.",
-    logo: "/logos/fruvita.jpg",
+    logo: "/logos/fruvita-refresh.svg",
     href: "/contact",
     linkLabel: "Discuss this venture",
     status: "Venture initiative",
   },
   {
-    name: "OOZII Grooming",
+    name: "OG OOzi Grooming",
     category: "Grooming & Personal Care",
     description:
       "A grooming and personal-care brand focused on barbering, grooming, and beauty services.",
@@ -41,7 +41,7 @@ const ventures = [
     status: "Venture initiative",
   },
   {
-    name: "Maishago",
+    name: "Mai Shago",
     category: "Retail & Lifestyle",
     description:
       "A retail brand for sourced non-food products, including Northern heritage clothing and accessories, footwear, and related goods.",
@@ -146,7 +146,7 @@ export default function VenturesPage() {
                     alt={`${venture.name} logo`}
                     width={320}
                     height={180}
-                    className="max-h-28 w-auto max-w-full object-contain"
+                    className={`max-h-28 max-w-full object-contain ${venture.name === "Mai Shago" ? "w-full max-w-[420px]" : venture.name === "OG OOzi Grooming" ? "w-full max-w-[360px]" : "w-auto"}`}
                   />
                 ) : (
                   <div className="text-center">
@@ -165,7 +165,12 @@ export default function VenturesPage() {
               </p>
 
               <h3 className="mt-2 text-2xl font-semibold">
-                {venture.name}
+                {venture.name === "OG OOzi Grooming" ? (
+                  <span className="inline-flex items-center gap-2">
+                    <span className="inline-flex h-8 w-8 items-center justify-center rounded-md bg-[#1A2B3B] text-xs font-extrabold tracking-wide text-white">OG</span>
+                    <span>OOzi Grooming</span>
+                  </span>
+                ) : venture.name}
               </h3>
 
               <p className="mt-3 flex-1 text-sm leading-7 text-slate-600">

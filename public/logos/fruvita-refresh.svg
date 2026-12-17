@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">Fruvita</title>
+  <desc id="desc">Fruvita fresh fruit and produce brand logo</desc>
+  <defs>
+    <linearGradient id="fruit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFD75E"/><stop offset="1" stop-color="#F28A24"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#79B83A"/><stop offset="1" stop-color="#276B36"/></linearGradient>
+  </defs>
+  <g transform="translate(52 26)">
+    <path d="M128 67C88 15 38 20 23 35c7 42 52 65 105 50" fill="#75B843"/>
+    <path d="M135 68c20-53 69-68 91-52-1 45-36 73-91 77" fill="#2F7C43"/>
+    <path d="M131 73c-3-24 0-42 12-59" fill="none" stroke="#6D4B2C" stroke-width="10" stroke-linecap="round"/>
+    <path d="M53 124c0-52 39-90 82-90s82 38 82 90c0 56-36 95-82 95s-82-39-82-95Z" fill="url(#fruit)"/>
+    <path d="M135 39c-16 25-20 50-15 79" fill="none" stroke="#FFF0B0" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+    <path d="M30 210c47 31 143 34 205-1" fill="none" stroke="url(#green)" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g fill="#286B38">
+    <text x="330" y="160" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="800" letter-spacing="4">FRUVITA</text>
+    <path d="M342 191h330" stroke="#8ABF45" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text x="336" y="231" fill="#647A53" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" letter-spacing="5">FRESH FRUIT &amp; PRODUCE</text>
+</svg>

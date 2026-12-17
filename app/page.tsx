@@ -20,7 +20,7 @@ const ventures = [
     href: "/ventures",
   },
   {
-    name: "OOZII Grooming",
+    name: "OG OOzi Grooming",
     category: "Grooming & Personal Care",
     description:
       "A grooming and personal-care business initiative focused on barbering, grooming, and beauty services.",
@@ -28,7 +28,7 @@ const ventures = [
     href: "/ventures",
   },
   {
-    name: "Maishago",
+    name: "Mai Shago",
     category: "Retail & Commerce",
     description:
       "A planned retail brand focused on sourced non-food products, including clothing, accessories, and footwear.",
