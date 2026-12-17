@@ -30,7 +30,7 @@ const portfolio = [
   },
   {
     number: "03",
-    name: "OG OOzi Grooming",
+    name: "OOzi Grooming (OG)",
     category: "Grooming & Personal Care",
     description:
       "A grooming and personal-care venture concept centred on barbering, grooming services, and related customer experiences.",
