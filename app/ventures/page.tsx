@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Ventures",
   description:
-    "Explore the emerging CMR Group portfolio, including CMR Labs, Fruvita, OG OOzi Grooming, Mai Shago, and CMR Studio.",
+    "Explore the emerging CMR Group portfolio, including CMR Labs, Fruvita, OOzi Grooming (OG), Mai Shago, and CMR Studio.",
 };
 
 const ventures = [
@@ -31,7 +31,7 @@ const ventures = [
     status: "Venture initiative",
   },
   {
-    name: "OG OOzi Grooming",
+    name: "OOzi Grooming (OG)",
     category: "Grooming & Personal Care",
     description:
       "A grooming and personal-care brand focused on barbering, grooming, and beauty services.",
@@ -146,7 +146,7 @@ export default function VenturesPage() {
                     alt={`${venture.name} logo`}
                     width={320}
                     height={180}
-                    className={`object-contain ${venture.name === "Fruvita" ? "max-h-20 max-w-[85%] w-auto" : "max-h-28 max-w-full"} ${venture.name === "Mai Shago" ? "w-full max-w-[420px]" : venture.name === "OG OOzi Grooming" ? "w-full max-w-[360px]" : ""}`}
+                    className={`object-contain ${venture.name === "Fruvita" ? "max-h-20 max-w-[85%] w-auto" : "max-h-28 max-w-full"} ${venture.name === "Mai Shago" ? "w-full max-w-[420px]" : venture.name === "OOzi Grooming (OG)" ? "w-full max-w-[360px]" : ""}`}
                   />
                 ) : (
                   <div className="text-center">
@@ -165,7 +165,7 @@ export default function VenturesPage() {
               </p>
 
               <h3 className="mt-2 text-2xl font-semibold">
-                {venture.name === "OG OOzi Grooming" ? (
+                {venture.name === "OOzi Grooming (OG)" ? (
                   <span className="inline-flex items-center gap-2">
                     <span className="inline-flex h-8 w-8 items-center justify-center rounded-md bg-[#1A2B3B] text-xs font-extrabold tracking-wide text-white">OG</span>
                     <span>OOzi Grooming</span>
