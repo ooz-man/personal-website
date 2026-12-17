@@ -146,7 +146,7 @@ export default function VenturesPage() {
                     alt={`${venture.name} logo`}
                     width={320}
                     height={180}
-                    className={`max-h-28 max-w-full object-contain ${venture.name === "Mai Shago" ? "w-full max-w-[420px]" : venture.name === "OG OOzi Grooming" ? "w-full max-w-[360px]" : "w-auto"}`}
+                    className={`object-contain ${venture.name === "Fruvita" ? "max-h-20 max-w-[85%] w-auto" : "max-h-28 max-w-full"} ${venture.name === "Mai Shago" ? "w-full max-w-[420px]" : venture.name === "OG OOzi Grooming" ? "w-full max-w-[360px]" : ""}`}
                   />
                 ) : (
                   <div className="text-center">
